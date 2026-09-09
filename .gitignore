@@ -1,0 +1,31 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Large datasets
+*.npy
+
+# Model files
+*.hdf5
+*.h5
+*.pkl
+
+# Training and dataset images
+trainingImages/
+testImages/
+lidc-idri/
+
+# ZIP files
+*.zip
+
+# System files
+.DS_Store
+Thumbs.db
