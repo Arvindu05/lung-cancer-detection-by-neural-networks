@@ -184,10 +184,7 @@ Verification: Your GitHub profile card appears alongside Arvindu05 under Contrib
 
 Tip if pushing from Git locally: Before running git commit in Git Bash or VS Code, make sure your local Git email matches your GitHub account email (git config user.email "your-github-email@example.com"), otherwise GitHub will record the commit without linking it to your profile.
 
-http://10.226.43.178/ISO/Student_Feedback.php
-That URL ([http://10.226.43.178/ISO/Student_Feedback.php](http://10.226.43.178/ISO/Student_Feedback.php)) is a private local network IP address (10.226.43.178 — typically an internal campus or training center intranet server like C-DAC's local network), so I cannot open or fetch it directly from the cloud.
-
-If you open that link in a browser tab while connected to that local Wi-Fi or LAN, I can see the shared page and help you with it—or tell me what you'd like to do with the student feedback form.
+.
 
 [[# 🫁 A Novel Hybrid Deep Learning Method for Early Detection of Lung Cancer (CCDC-HNN)
 
