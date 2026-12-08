@@ -114,75 +114,12 @@ Explainability maps to show why a nodule was classified as malignant
 
 
 
-Conversation with Gemini
-WHAT SHOULD I DO NOW 
-You already have push access to Arvindu05/lung-cancer-detection-by-neural-networks on main, and the repository currently has just a single Initial project upload commit (09507fa) with no README.md or repository description yet. Since you already have direct push access, you don't even need to fork it to push updates—unless you prefer keeping an isolated fork under your own account first.
 
-Recommended Next Steps
-1
-Clone or pull the latest main branch locally
-Use Git Bash or PowerShell
-Clone lung-cancer-detection-by-neural-networks if you haven't already, or run git pull origin main so your local workspace matches the 09507fa commit.
 
-2
-Add a clear README.md and repository metadata
-Create a README.md (using Add file on the page or locally) documenting the U-Net segmentation and CNN + LSTM lung nodule detection pipeline, dataset details (LIDC-IDRI), setup instructions (requirements.txt / run.bat), and usage of Main.py. Also fill in the About description and topics on the right sidebar.
 
-3
-Verify files and clean up stray artifacts
-Check the existing files (model, Main.py, SCREENS.docx, requirements.txt, run.bat, test.png, and .gitignore) to make sure paths, dependencies, and large weights/test files are organized cleanly before pushing.
 
-4
-Commit and push your updates to main
-Stage your changes, write a clear commit message (such as Add project README and setup documentation), and push directly to main.
 
-I ACCESSTED IT 
-Awesome—now that you've accepted the collaborator invite and have direct push access to Arvindu05/lung-cancer-detection-by-neural-networks, you can start contributing straight to main (or via a feature branch) without needing to fork first.
 
-Here is the quickest workflow to get your changes live:
-
-Add a README.md right on GitHub
-Click Add a README on the page to document the project architecture (U-Net lung segmentation + hybrid CNN-LSTM nodule classification on the LIDC-IDRI dataset), setup steps (requirements.txt / run.bat), and contributor credits. Committing this immediately adds your GitHub profile (empatiharshit28-cyber) to the Contributors list on the right sidebar.
-
-Clone the repository locally for code updates
-Open Git Bash or PowerShell on your Windows machine and run:
-
-Bash
-git clone https://github.com/Arvindu05/lung-cancer-detection-by-neural-networks.git
-cd lung-cancer-detection-by-neural-networks
-Review and update the project files
-Check Main.py, requirements.txt, run.bat, and the model folder locally in VS Code to ensure paths are relative and dependencies are pinned cleanly.
-
-Commit and push your changes
-
-Bash
-git add .
-git commit -m "Add documentation and project updates"
-git push origin main
-HOW TO ADD MYSELF AS CONTRIBUTOR 
-GitHub automatically lists you under Insights → Contributors as soon as you make at least one commit to the default branch (main) using an email address linked to your GitHub account.
-
-Right now, only Arvindu05 appears on the Contributors page because they authored the sole commit in the repository.
-
-1
-Go to the Code tab
-On this repository
-Click Code in the top-left navigation bar of Arvindu05/lung-cancer-detection-by-neural-networks.
-Verification: You see the repository file list and the Add file button.
-
-2
-Create and commit a README.md file
-2 min
-Click Add file → Create new file (or click Add a README), name the file README.md, add your project overview and contributor credits, and click Commit changes... directly to main.
-Verification: The commit completes and README.md appears in the repository file list with your avatar next to the latest commit.
-
-3
-Confirm your name on the Contributors graph
-May take a few minutes
-Return to Insights → Contributors and refresh the page.
-Verification: Your GitHub profile card appears alongside Arvindu05 under Contributors (note that GitHub's graph cache can take a few minutes to update after your first commit).
-
-Tip if pushing from Git locally: Before running git commit in Git Bash or VS Code, make sure your local Git email matches your GitHub account email (git config user.email "your-github-email@example.com"), otherwise GitHub will record the commit without linking it to your profile.
 
 .
 
@@ -327,15 +264,8 @@ This project is built for **research and educational purposes only**. It is not 
 - **Empati Harshit**
 - GitHub: [empatiharshit28-cyber](https://github.com/empatiharshit28-cyber)
 - LinkedIn: [harshit-empati](https://www.linkedin.com/in/harshit-empati)
-- Email: empatiharshit28@gmail.com](http://10.226.43.178/ISO](http://10.226.43.178/ISO/Student_Feedback.php)/Student_Feedback.php)
-You're right on the README.md editor in Arvindu05/lung-cancer-detection-by-neural-networks, and your draft has a few syntax/repo details to fix before clicking Commit changes...:
+ 
 
-Fix broken Markdown/links at the bottom & unclosed code fence: Your draft has an extra [[ at the top, an unclosed ``` under Installation, a stray ](http://10.226.43.178/ISO](http://10.226.43.178/ISO/Student_Feedback.php)/Student_Feedback.php) link at the end, and <your-main-file>.py instead of Main.py (which is the actual file in this repo).
-
-Align with the repo's actual structure: The repo currently has Main.py, model, requirements.txt, run.bat, SCREENS.docx, test.png, and .gitignore, and the owner/remote path is Arvindu05/lung-cancer-detection-by-neural-networks (with your teammate/collaborator details alongside yours).
-
-Ready-to-Paste README.md
-Markdown
 # 🫁 A Novel Hybrid Deep Learning Method for Early Detection of Lung Cancer (CCDC-HNN)
 
 A deep learning system that detects lung cancer from **CT scan images** at an early stage. It segments cancerous regions with **U-Net** and classifies the detected nodules as **Benign or Malignant** using **CCDC-HNN (Cancer Cell Detection using Hybrid Neural Network)**, a hybrid of **CNN and LSTM**.
